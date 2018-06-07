@@ -3,7 +3,6 @@ The _utility library is the most important module of the PPDK. Every other modul
 _utility contains a collection of useful, lightweight functions for use with GameMakerStudio2. All the scripts in here are free for anyone to use and are designed to add simple functionality to GMS:2 and improve workflow.
 
 ## Index
-### [\[Core\]: \_utility Library](#core-_utility-library-1)
 #### Datatype Functions
 * [array](#array) 
 * [boolean](#boolean) 
@@ -17,7 +16,7 @@ _utility contains a collection of useful, lightweight functions for use with Gam
 * [objv](#objv) 
 * [...misc](#misc) 
 
-## \[Core\]: \_utility Library
+## _utility Library
 
 ### array
 A set of very useful functions for getting exactly what you need from arrays with ease
