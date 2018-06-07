@@ -1,0 +1,3 @@
+The _utility library is the most important module of the PPDK. Every other module requires the scripts contained in it and **_you should never attempt to use parts of the PPDK without_ __utility_.**
+
+_utility contains a collection of useful, lightweight functions for use with GameMakerStudio2. All the scripts in here are free for anyone to use and are designed to add simple functionality to GMS:2 and improve workflow.
